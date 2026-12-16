@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-212122-948F-GeneralPositionIntegerDistanceGraphContainsInfiniteClique",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ce3ba5c44343a04d7bd921f0c0187e02c0246558fef27b932e5499b877e676e0",
+      "source": {
+        "revision": "ae98ba9ca1123cb77ccd41a1887642cf5aeebe26",
+        "path": "README.md",
+        "sha256": "06169f69faf98c658240d424cf2555ea5e54888b02b96d2df74341210806202b",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Published pp. 227–231. The note under Erdős Problem 130 attributes the infinite complete-subgraph question to this paper. The printed paragraph is pending verification.",
+        "prior_credit": "The note under Erdős Problem 130 attributes the question to Paul Erdős. Norman H. Anning and Paul Erdős proved in 1945 that every infinite planar set with pairwise integral distances is collinear, which gives a negative answer."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an infinite general-position set $A\\subseteq\\mathbb{R}^2$ whose integer-distance graph $G_A$ contains an infinite clique? Equivalently, can such an $A$ contain an infinite subset $C\\subseteq A$ in which each pair of distinct points is an integer distance apart?",
+          "title": "Can a general-position integer-distance graph contain an infinite clique?",
+          "value": "The target asks for an actual infinite complete subgraph. Its negation states that every clique in every such graph is finite."
+        },
+        "zh": {
+          "statement": "是否存在无限的一般位置点集 $A\\subseteq\\mathbb{R}^2$，使其整数距离图 $G_A$ 包含无限团？等价地，这样的 $A$ 能否包含无限子集 $C\\subseteq A$，使得 $C$ 中任意两个互异点之间的距离都是整数？",
+          "title": "一般位置平面点集的整数距离图能否包含无限团",
+          "value": "此命题询问是否存在一个无限完全子图。其否定表明，每个此类图中的每个团都是有限的。"
+        }
+      }
+    }
+  }
 }
